@@ -43,7 +43,7 @@ UI fade out.
 - delay: Wait time before fading
 
 ### Rgb2Hsv(float r, float g, float b) : `float[]`
-Conversion from RGB(0~255) to HSV(0~1).
+Conversion from RGB(0\~255) to HSV(0\~1).
 ```
 var hsv = global.KirinUtil.media.Rgb2Hsv(0, 0, 255);
 print("H=" hsv[0] + ", S=" + hsv[1] + ", V=" + hsv[2]);
@@ -51,7 +51,7 @@ print("H=" hsv[0] + ", S=" + hsv[1] + ", V=" + hsv[2]);
 ```  
 
 ### Hsv2Rgb(float h, float s, float v) : `int[]`
-Conversion from HSV(0~1) to RGB(0~255).
+Conversion from HSV(0\~1) to RGB(0\~255).
 ```
 var rgb = global.KirinUtil.media.Hsv2Rgb(0.5, 1, 1);
 print("R=" rgb[0] + ", G=" + rgb[1] + ", B=" + rgb[2]);
